@@ -1,0 +1,13 @@
+﻿2026-Dec-06-13:59:03 : ETL job started
+2026-Dec-06-13:59:03 : Extract phase started
+2026-Dec-06-13:59:05 : Extract phase ended; extracted 191 rows
+2026-Dec-06-13:59:05 : Transform phase started
+2026-Dec-06-13:59:05 : Transform phase ended
+2026-Dec-06-13:59:05 : CSV load phase started
+2026-Dec-06-13:59:05 : CSV load phase ended; saved D:\Learn Data Eng\ETL\GDP\Countries_by_GDP.csv
+2026-Dec-06-13:59:05 : JSON output saved to D:\Learn Data Eng\ETL\GDP\Countries_by_GDP.json
+2026-Dec-06-13:59:05 : Database load phase started
+2026-Dec-06-13:59:05 : Database load phase ended; saved table Countries_by_GDP
+2026-Dec-06-13:59:05 : Database query started
+2026-Dec-06-13:59:05 : Database query ended; returned 69 rows
+2026-Dec-06-13:59:05 : ETL job completed successfully
